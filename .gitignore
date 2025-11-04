@@ -21,4 +21,4 @@ Thumbs.db
 
 # Base de datos
 data/*.json
-!data/.gitkeep
+!data/.gitkeep 
